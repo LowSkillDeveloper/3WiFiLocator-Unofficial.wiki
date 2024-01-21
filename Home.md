@@ -1,4 +1,4 @@
-##  Wiki navigation:
+##  Wiki navigation for Unofficial 3WiFi Locator v2:
 - [Server List](#server-list)
 - [Double Scanning Feature](#double-scanning-feature)
 - [Local WiFi Database (Network History)](#local-wifi-database-network-history)
