@@ -1,3 +1,14 @@
+##  Wiki navigation:
+- [Server List](#server-list)
+- [Double Scanning Feature](#double-scanning-feature)
+- [Local WiFi Database (Network History)](#local-wifi-database-network-history)
+- [Dark Theme Mode](#dark-theme-mode)
+- [3WiFi API Keys Display](#3wifi-api-keys-display)
+- [Offline Vendor Database](#offline-vendor-database)
+- [Offline Mode Button](#offline-mode-button)
+- [Application Update Check Feature](#application-update-check-feature)
+- [Account Logout Buttons](#account-logout-buttons)
+
 # Server List
 
 ### Q: What is the Server List feature?
