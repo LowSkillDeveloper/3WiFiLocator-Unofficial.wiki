@@ -160,3 +160,13 @@ However, this only adds the server to your application. You cannot add your serv
 
 ---
 
+# Account Logout Buttons
+
+### Q: What has changed with the account logout buttons?
+**A:** Initially, the app had a single logout button located at the root of the settings. Now, we've added more logout buttons for easier access. These are located on the 'Account Information' page and in the 'Other Settings' section.
+
+### Q: Why were additional logout buttons added?
+**A:** The addition of these buttons is to provide more convenience and flexibility. It makes logging out of your account more accessible, without having to navigate back to the main settings menu.
+
+### Q: Will the functionality of logging out be different in these locations?
+**A:** No, the functionality remains the same regardless of which logout button you use.
