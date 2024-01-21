@@ -43,6 +43,45 @@ However, this only adds the server to your application. You cannot add your serv
 
 ***
 
+# Local WiFi Database (Network History)
+
+### Q: What is the Local WiFi Database (Networks History)?
+**A:** This is a feature that stores a history of networks data discovered in 3wifi for networks you've scanned. It creates a local database within the app, saving networks when you find relevant data in 3wifi.
+
+### Q: Is there an option to disable automatic data addition from 3wifi to the local database?
+**A:** Yes, there is a switch in the settings to disable the automatic addition of data received from 3wifi to the local database.
+
+### Q: Can I import and export data from the local database?
+**A:** Yes, you can export and import the entire database to and from a JSON file. Exported files are saved in the smartphone's download folder.
+
+### Q: Is there an option for manually adding data to the database?
+**A:** Absolutely! You can manually add network details to the database, providing greater flexibility in managing your network information.
+
+### Q: What interactions are possible with networks in the database?
+**A:** The database allows various interactions, including WPS generation, WPS connection, and copying ESSID, among other functionalities.
+
+### Q: Does the database include login and password columns for router admin panels?
+**A:** Yes, there are added columns for router admin panel login and password. These can be filled manually or imported from a routerscan TXT file.
+
+### Q: Can I import data from RouterScan or myuploads.txt from 3wifi?
+**A:** The app supports importing TXT files from RouterScan and myuploads.txt from 3wifi site. It's even capable of handling large myuploads.txt files containing more than 100K lines. But adding such an amount may take 5 minutes and if you already have records in the database, it may take longer, since each added record will be checked for duplicates.
+
+### Q: Can I edit entries in the Local WiFi Database?
+**A:** Yes, the app provides the option to edit any entry in the Local WiFi Database.
+
+### Q: Is there an option for a complete database reset?
+**A:** Definitely. If you need to start fresh, there's a feature to completely clear out the entire database, removing all previously stored data.
+
+### Q: What are the options available when importing data into the database?
+**A:** When importing data, you have two choices:
+  1. **Clear and Import**: This option will first clear the existing database and then import new data from the selected file.
+  2. **Append Without Duplicates**: With this choice, new records are added to the existing database, and the app ensures that duplicates are not added.
+
+### Q: Can I disable the automatic check in the local database after an online 3wifi check?
+**A:** Another switch in the settings allows you to disable the automatic check in the local database after conducting an online 3wifi check.
+
+---
+
 # Dark Theme Mode
 
 ### Q: What is the Dark Theme mode?
