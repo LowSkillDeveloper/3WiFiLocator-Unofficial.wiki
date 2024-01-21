@@ -88,3 +88,17 @@ However, this only adds the server to your application. You cannot add your serv
 
 
 ***
+
+# Offline Mode Button
+
+### Q: What is the Offline Mode Button?
+**A:** The Offline Mode Button is a feature in the 3WiFi Locator app that allows users to use the app effectively even without an internet connection. 
+
+### Q: Why was the Offline Mode Button reintroduced?
+**A:** In earlier versions, the Offline Mode Button was a part of the app. However, it was unintentionally removed during a redesign and the transition from Java to Kotlin by drygdryg. Recognizing its importance, especially in light of recent connectivity issues, the button has been brought back.
+
+### Q: Where can I find the Offline Mode Button?
+**A:** The Offline Mode Button is conveniently located in the start menu of the app, making it easily accessible for users to switch to offline mode as needed.
+
+---
+
