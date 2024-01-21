@@ -102,3 +102,22 @@ However, this only adds the server to your application. You cannot add your serv
 
 ---
 
+# Application Update Check Feature 
+
+### Q: What is the Application Update Check feature?
+**A:** The Application Update Check is a feature that automatically checks for updates to the app upon startup. It ensures that users always have the latest version with all the new features and bug fixes.
+
+### Q: Is there a way to manually check for updates?
+**A:** Yes, besides the automatic check at startup, users can manually check for updates through a dedicated button in the app settings.
+
+### Q: How can I disable the automatic update check on startup?
+**A:** To disable this automatic check, go to `Settings -> Locator Settings` in the app. Here, you can toggle off the option for automatic update checks.
+
+### Q: Where does the app check for new updates and download changelogs?
+**A:** The app checks for new versions and downloads changelogs directly from our GitHub repository. This is done through the `update.json` file, which you can view here: [update.json](https://github.com/LowSkillDeveloper/3WiFiLocator-Unofficial/blob/master-v2/update.json).
+
+### Q: Where does the update link direct to?
+**A:** The link for downloading the new version directs users to the 'releases' page of our GitHub repository, found here: [releases](https://github.com/LowSkillDeveloper/3WiFiLocator-Unofficial/releases). This link is hardcoded into the app, ensuring that users always get a safe and direct link to our official repository, with no external or third-party resources involved.
+
+---
+
