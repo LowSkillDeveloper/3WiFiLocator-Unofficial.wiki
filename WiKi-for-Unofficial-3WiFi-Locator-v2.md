@@ -22,6 +22,8 @@ However, this only adds the server to your application. You cannot add your serv
 ### Q: What happens to the server list when I'm offline?
 **A:** In offline mode, the app will only display the main **hardcoded** server in the list.
 
+***
+
 # Double Scanning Feature
 
 ### Q: What is the Double Scanning feature?
@@ -39,6 +41,8 @@ However, this only adds the server to your application. You cannot add your serv
 ### Q: Will enabling the Double Scanning feature slow down the app?
 **A:** Yes. At a minimum, the scanning time will double, and a 4-second wait between scans will be added. Plus it takes time to compare the lists and put them into one, but this doesn’t slow down the process much.
 
+***
+
 # Dark Theme Mode
 
 ### Q: What is the Dark Theme mode?
@@ -50,6 +54,8 @@ However, this only adds the server to your application. You cannot add your serv
 ### Q: Is the Dark Theme mode enabled by default?
 **A:** No, the Dark Theme mode is not enabled by default.
 
+***
+
 # 3WiFi API Keys Display
 
 ### Q: Why was the API key display feature added?
@@ -60,3 +66,25 @@ However, this only adds the server to your application. You cannot add your serv
 
 ### Q: How can I copy my API keys?
 **A:** Next to your displayed API keys, there's a "Copy" button. Simply click on this button to copy the keys to your clipboard, making it easy to use them wherever needed.
+
+***
+
+# Offline Vendor Database
+
+### Q: What is the Offline Vendor Database?
+**A:** The Offline Vendor Database is a built-in feature in the 3WiFi Locator app that provides information about the router vendor. It's particularly useful when there's no internet connection or when online vendor information retrieval faces issues.
+
+### Q: When does the Offline Vendor Database come into play?
+**A:** This database is always functional. It activates regardless of your online status, ensuring you have access to vendor information at all times. 
+
+### Q: Where is the vendor information displayed in the app?
+**A:** The vendor details obtained from the Offline Vendor Database are displayed on the WPS PIN Generator page.
+
+### Q: Can I turn off the Offline Vendor Database?
+**A:** The Offline Vendor Database is a permanent feature of the app and cannot be turned off.
+
+### Q: Does the Offline Vendor Database require regular updates?
+**A:** No. Updates occur rarely and only come with a full application update.
+
+
+***
