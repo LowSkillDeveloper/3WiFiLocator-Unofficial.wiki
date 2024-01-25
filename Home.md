@@ -1,4 +1,5 @@
 ##  Wiki navigation for Unofficial 3WiFi Locator v2:
+- [Connect to the 3WIFI server directly by IP address](#connect-to-the-3wifi-server-directly-by-ip-address-adding-host-to-post-requests-to-server-ip)
 - [Server List](#server-list)
 - [Double Scanning Feature](#double-scanning-feature)
 - [Local WiFi Database (Network History)](#local-wifi-database-network-history)
@@ -8,6 +9,34 @@
 - [Offline Mode Button](#offline-mode-button)
 - [Application Update Check Feature](#application-update-check-feature)
 - [Account Logout Buttons](#account-logout-buttons)
+
+# Connect to the 3WIFI server directly by IP address (Adding HOST to POST requests to server IP)
+
+### Q: What is the purpose of connecting to the 3WIFI server directly by IP?
+**A:** Connecting directly to the 3WIFI server by IP allows the app to bypass potential DNS issues or restrictions, ensuring a more reliable connection. This is particularly useful when the domain name of the server is not accessible due to network restrictions or other issues.
+
+### Q: How does adding HOST to POST requests help?
+**A:** By adding the HOST header to POST requests, the app can communicate with the server using its IP address while still ensuring that the request is properly routed to the correct virtual host on the server. This is essential when servers are configured to serve multiple domains.
+
+### Q: Can I enable or disable this feature?
+**A:** Yes. This feature can be toggled in the app's settings. Enabling it will add the HOST header (3wifi.stascorp.com) to your POST requests, but only to the this ip adress: 134.0.119.34, if a different ip or domain name is specified, then nothing will be added to the POST request.
+
+### Q: Is it safe to connect directly by IP?
+**A:** Yes. It is safer and faster than using a third-party proxy server to forward requests to the main server.
+
+### Q: What should I do if I'm unable to connect after enabling this feature?
+**A:** Perhaps the server is completely unavailable or you have problems with your account on the site. Contact the admin in the telegram channel. You can also try disabling adding host in post requests in the settings. If all else fails, try using a third-party proxy server to redirect to the official server.
+
+### Q: Will I notice any difference in the app's functionality with this feature enabled?
+**A:** Functionally, the app remains the same. The only difference is in how it connects to the server, which should be seamless to the user.
+
+### Q: Is this feature enabled by default?
+**A:** Yes, it is enabled by default, since it does not affect other servers or IP addresses, the setting applies only to ip 134.0.119.34. But you can also turn it off in the settings.
+
+### Q: What are the benefits of using an IP address over a domain name?
+**A:** Using an IP address can bypass certain network filters or issues with DNS resolution, potentially resulting in a more stable and faster connection to the server.
+
+***
 
 # Server List
 
